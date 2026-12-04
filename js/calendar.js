@@ -86,10 +86,6 @@
       booked = {};
       data.nights.forEach(function (k) { booked[k] = true; });
       render();
-      if (data.updated) {
-        var u = new Date(data.updated.replace("Z", ":00Z"));
-        if (!isNaN(u)) status.textContent = "Bookings last changed " + u.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) + ". Please call to confirm your dates.";
-      }
     })
     .catch(showGoogleEmbed);
 })();
