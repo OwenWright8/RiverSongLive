@@ -1,136 +1,84 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Riversong | Calendar</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="favicon.ico" type="image/x-icon" />
-  </head>
-  <style>
-    .content-cal {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      padding: 40px 10px;
-      position: relative;
-      z-index: 10;
-      animation: fadeIn 1s ease-out;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .content-cal h1 {
-      font-size: 48px;
-      font-family: 'Playfair Display', serif;
-      font-weight: 600;
-      margin: 40px 20px 50px;
-      color: #ffffff;
-      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
-      letter-spacing: 1px;
-    }
-
-    iframe {
-      max-width: 100%;
-      z-index: 5;
-      border-radius: 12px !important;
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
-      border: 1px solid rgba(255, 255, 255, 0.1) !important;
-      margin-bottom: 30px;
-    }
-
-    p {
-      background: linear-gradient(135deg, rgba(34, 32, 32, 0.95), rgba(42, 40, 40, 0.95));
-      padding: 30px 40px;
-      border-radius: 12px;
-      max-width: 800px;
-      font-size: 17px;
-      line-height: 1.8;
-      color: rgba(255, 255, 255, 0.9);
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    @media (max-width: 768px) {
-      .content-cal h1 {
-        font-size: 36px;
-        margin: 30px 20px 40px;
-      }
-      p {
-        padding: 20px;
-        font-size: 16px;
-      }
-    }
-  </style>
-  <body>
-    <nav class="navbar navbar-expand-lg navbar-light">
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-toggle="collapse"
-        data-target="#navbarNav"
-        aria-controls="navbarNav"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav mx-auto">
-          <li class="nav-item" id="home">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item" id="about">
-            <a class="nav-link" href="about.html">About</a>
-          </li>
-          <li class="nav-item active" id="calendar">
-            <div class="nav-container">
-              <a class="nav-link" href="calendar.html">Calendar</a>
-              <div class="underline"></div>
-            </div>
-          </li>
-          <li class="nav-item" id="rates">
-            <a class="nav-link" href="rates.html">Rates</a>
-          </li>
-          <li class="nav-item" id="activities">
-            <a class="nav-link" href="activities.html">Activities</a>
-          </li>
-          <li class="nav-item" id="moods">
-            <a class="nav-link" href="moods.html">Moods</a>
-          </li>
-        </ul>
-      </div>
-    </nav>
-    <div class="content-cal">
-      <h1>Calendar</h1>
-      <iframe
-        src="https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23F6BF26&ctz=America%2FNew_York&showCalendars=0&showTabs=0&showPrint=0&showTitle=0&src=ZmE5MmVmNTg1MzA4ZDM4NTk4ZWM5MjQ3ZGI2YzM2Mjg2YjJiOTg4ZGVjNTRhYjk4ODRjMDI0MmI4MjZlOWQ5MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%234285F4"
-        style="border: solid 1px #777"
-        width="800"
-        height="600"
-        frameborder="0"
-        scrolling="no"
-      ></iframe>
-      <p>
-        For reservations phone Darlene Vasser, Riversong Owner, (502) 314-4007
-        or email dvasser46@gmail.com.
-      </p>
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Availability Calendar | Riversong Cabin</title>
+  <meta name="description" content="Check open dates for Riversong Cabin on the Ohio River in Leavenworth, Indiana, then call Darlene at (502) 314-4007 to reserve.">
+  <link rel="canonical" href="https://cabinriversong.com/calendar.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Riversong Cabin">
+  <meta property="og:title" content="Availability Calendar | Riversong Cabin">
+  <meta property="og:description" content="Check open dates for Riversong Cabin on the Ohio River in Leavenworth, Indiana, then call Darlene at (502) 314-4007 to reserve.">
+  <meta property="og:url" content="https://cabinriversong.com/calendar.html">
+  <meta property="og:image" content="https://cabinriversong.com/assets/img/river-sunset.webp">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#1f3d38">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=5">
+  <script src="js/site.js?v=5" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header over-hero" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Riversong Cabin home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3d38"/><g fill="none" stroke="#f6f2ea" stroke-linecap="round" stroke-linejoin="round"><path d="M9 37 L32 10 L55 37" stroke-width="4.2"/><path d="M15 37 H49 M32 11 V37 M32 37 L22.5 25 M32 37 L41.5 25" stroke-width="2.8"/></g><path d="M9 47 q5.75 -4.5 11.5 0 t11.5 0 t11.5 0 t11.5 0" fill="none" stroke="#e39a5c" stroke-width="3.4" stroke-linecap="round"/><path d="M15 55 q4.25 -3.4 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="#e39a5c" stroke-width="2.6" stroke-linecap="round" opacity=".7"/></svg><span class="brand-text"><span class="brand-name">Riversong</span><span class="brand-sub"><span class="hide-sm">Timber-frame cabin · </span>Leavenworth, IN</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <nav class="nav" id="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="rates.html">Rates</a><a href="calendar.html" aria-current="page">Calendar</a><a href="activities.html">Activities</a><a href="moods.html">Moods</a><a class="btn btn-primary" href="tel:+15023144007">(502) 314-4007</a></nav>
     </div>
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.1/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script src="script.js?v=2"></script>
-  </body>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <img src="assets/img/sunset-violet.webp" alt="Purple sunset over a bend in the Ohio River" style="object-position:center" fetchpriority="high">
+      <div class="container">
+        <h1>Availability</h1>
+        <p>Booked nights are marked on the calendar. Find an open stretch, then call or email Darlene to reserve.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" id="calendar">
+        <div class="cal-live">
+          <div class="cal-toolbar">
+            <div class="cal-legend" aria-hidden="true">
+              <span><span class="swatch open"></span>Open</span>
+              <span><span class="swatch booked"></span>Booked</span>
+              <span><span class="swatch today"></span>Today</span>
+            </div>
+            <div class="cal-nav">
+              <button type="button" data-cal-prev aria-label="Previous month">&lsaquo;</button>
+              <strong data-cal-label aria-live="polite"></strong>
+              <button type="button" data-cal-next aria-label="Next month">&rsaquo;</button>
+            </div>
+          </div>
+          <div class="cal-months"></div>
+          <p class="cal-note"><span data-cal-status>Please call to confirm your dates.</span> A booked day means the cabin is taken that night. You can check in on the day another guest checks out.</p>
+        </div>
+        <div class="cal-fallback"></div>
+        <template id="google-cal">
+          <div class="cal-frame">
+            <iframe title="Riversong availability calendar" src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;bgcolor=%23F6BF26&amp;ctz=America%2FNew_York&amp;showCalendars=0&amp;showTabs=0&amp;showPrint=0&amp;showTitle=0&amp;src=ZmE5MmVmNTg1MzA4ZDM4NTk4ZWM5MjQ3ZGI2YzM2Mjg2YjJiOTg4ZGVjNTRhYjk4ODRjMDI0MmI4MjZlOWQ5MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&amp;color=%234285F4" loading="lazy"></iframe>
+          </div>
+        </template>
+        <noscript>
+          <div class="cal-frame">
+            <iframe title="Riversong availability calendar" src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;bgcolor=%23F6BF26&amp;ctz=America%2FNew_York&amp;showCalendars=0&amp;showTabs=0&amp;showPrint=0&amp;showTitle=0&amp;src=ZmE5MmVmNTg1MzA4ZDM4NTk4ZWM5MjQ3ZGI2YzM2Mjg2YjJiOTg4ZGVjNTRhYjk4ODRjMDI0MmI4MjZlOWQ5MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&amp;color=%234285F4"></iframe>
+          </div>
+        </noscript>
+      </div>
+    </section>
+    <script src="js/calendar.js?v=5" defer></script>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-contact"><span>Reservations with Darlene Vasser, owner</span><a href="tel:+15023144007">(502) 314-4007</a><a href="mailto:dvasser46@gmail.com">dvasser46@gmail.com</a></div>
+      <div class="footer-bottom"><span>&copy; <span data-year>2026</span> Riversong Cabin</span><span>No pets · No smoking inside · No parties or events</span></div>
+    </div>
+  </footer>
+</body>
 </html>
