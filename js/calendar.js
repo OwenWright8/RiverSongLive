@@ -28,12 +28,12 @@
     var days = new Date(y, m + 1, 0).getDate();
     var name = first.toLocaleDateString("en-US", { month: "long", year: "numeric" });
     var month = name.split(" ")[0];
-    var html = '<div class="cal-month"><h3>' + name + '</h3><div class="cal-grid" role="grid" aria-label="' + name + '"><div class="cal-row" role="row">';
+    var html = '<div class="cal-month"><h2>' + name + '</h2><div class="cal-grid" role="table" aria-label="' + name + '"><div class="cal-row" role="row">';
     ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].forEach(function (d) {
       html += '<div class="cal-dow" role="columnheader" aria-label="' + d + '">' + d.slice(0, 2) + "</div>";
     });
     html += "</div><div class=\"cal-row\" role=\"row\">";
-    for (var i = 0; i < first.getDay(); i++) html += '<div class="cal-day empty" role="gridcell"></div>';
+    for (var i = 0; i < first.getDay(); i++) html += '<div class="cal-day empty" role="cell"></div>';
     for (var d = 1; d <= days; d++) {
       var k = key(y, m, d);
       var cls = "cal-day";
@@ -41,7 +41,7 @@
       if (k < todayKey) { cls += " past"; desc = "past"; }
       else if (booked[k]) { cls += " booked"; desc = "booked"; }
       if (k === todayKey) cls += " today";
-      html += '<div class="' + cls + '" role="gridcell" aria-label="' + month + " " + d + ", " + desc + '"><span>' + d + "</span></div>";
+      html += '<div class="' + cls + '" role="cell" aria-label="' + month + " " + d + ", " + desc + '"><span>' + d + "</span></div>";
       if ((first.getDay() + d) % 7 === 0 && d < days) html += '</div><div class="cal-row" role="row">';
     }
     return html + "</div></div></div>";
@@ -65,6 +65,7 @@
   prevBtn.addEventListener("click", function () {
     var prev = new Date(view.getFullYear(), view.getMonth() - 1, 1);
     if (prev >= firstMonth) { view = prev; render(); }
+    if (prevBtn.disabled) nextBtn.focus(); // a disabled button would drop keyboard focus
   });
   nextBtn.addEventListener("click", function () {
     view = new Date(view.getFullYear(), view.getMonth() + 1, 1); render();

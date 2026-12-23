@@ -44,6 +44,20 @@
     reveals.forEach(function (el) { el.classList.add("in"); });
   }
 
+  // ---------- Swipeable rows: let keyboard users scroll them ----------
+  var rows = document.querySelectorAll(".cards-swipe");
+  var setRows = function () {
+    rows.forEach(function (r) {
+      if (r.scrollWidth > r.clientWidth + 1) {
+        r.tabIndex = 0; r.setAttribute("role", "region"); r.setAttribute("aria-label", "Rooms, scrolls sideways");
+      } else {
+        r.removeAttribute("tabindex"); r.removeAttribute("role"); r.removeAttribute("aria-label");
+      }
+    });
+  };
+  setRows();
+  window.addEventListener("resize", setRows);
+
   // ---------- Lightbox (one per gallery) ----------
   var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-lightbox]"));
   if (!buttons.length) return;
@@ -56,7 +70,7 @@
   lb.innerHTML =
     '<button type="button" class="lb-btn lb-close" aria-label="Close photo viewer">&times;</button>' +
     '<button type="button" class="lb-btn lb-prev" aria-label="Previous photo">&lsaquo;</button>' +
-    '<figure><img alt=""><figcaption></figcaption><span class="lb-count" aria-live="polite"></span></figure>' +
+    '<figure><img alt=""><figcaption aria-live="polite"></figcaption><span class="lb-count"></span></figure>' +
     '<button type="button" class="lb-btn lb-next" aria-label="Next photo">&rsaquo;</button>';
   document.body.appendChild(lb);
   var lbImg = lb.querySelector("img");
